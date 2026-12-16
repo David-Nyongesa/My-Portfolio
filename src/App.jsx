@@ -98,7 +98,7 @@ export default function App() {
           <>
             <section className="hero">
               <div>
-                <h1>From idea to fully functional products.</h1>
+                <h1>From just an idea to fully functional products.</h1>
                 <p className="lead">
                   I’m David, a full-stack developer with a graphic design
                   background, looking for a full-stack role.
@@ -121,11 +121,8 @@ export default function App() {
               <figure className="portrait">
                 <img
                   src="/img/david.jpg"
-                  alt="David Nyongesa in his graduation cap and gown"
+                  alt="David Nyongesa's graduation portrait"
                 />
-                <figcaption>
-                  Moringa School graduation, Software Engineering
-                </figcaption>
               </figure>
             </section>
             <section id="about">

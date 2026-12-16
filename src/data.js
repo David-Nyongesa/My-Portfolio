@@ -67,15 +67,16 @@ export const projects = [
   },
 ];
 export const skills = {
-  Frontend: ["React", "JavaScript", "HTML", "CSS", "Tailwind CSS"],
+  Frontend: ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
   Backend: ["Python", "Flask", "Node.js", "SQL"],
-  Tools: ["Git"],
+  Tools: ["Git", "GitHub", "Docker", "Netlify", "Postman", "Render"],
   Design: [
     "Corporate branding and identity",
     "Layout and typography",
     "Photo editing",
     "Visual communication",
     "Graphic design principles",
+    "Adobe Illustrator and Photoshop",
   ],
 };
 export const journey = [
