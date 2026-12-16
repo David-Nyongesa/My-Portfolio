@@ -98,7 +98,7 @@ export default function App() {
           <>
             <section className="hero">
               <div>
-                <h1>I design it, then I build the whole thing.</h1>
+                <h1>From idea to fully functional products.</h1>
                 <p className="lead">
                   I’m David, a full-stack developer with a graphic design
                   background, looking for a full-stack role.
