@@ -40,18 +40,29 @@ export default function App() {
         localStorage.theme = next;
       } catch {}
     };
-    if (!document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (
+      !document.startViewTransition ||
+      matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
       return apply();
     }
     const r = e.currentTarget.getBoundingClientRect();
-    document.documentElement.style.setProperty("--tx", r.left + r.width / 2 + "px");
-    document.documentElement.style.setProperty("--ty", r.top + r.height / 2 + "px");
+    document.documentElement.style.setProperty(
+      "--tx",
+      r.left + r.width / 2 + "px",
+    );
+    document.documentElement.style.setProperty(
+      "--ty",
+      r.top + r.height / 2 + "px",
+    );
     document.startViewTransition(() => flushSync(apply));
   };
 
   return (
     <>
-      <a className="skip" href="#work">Skip to projects</a>
+      <a className="skip" href="#work">
+        Skip to projects
+      </a>
       <div className="ring" ref={ring} aria-hidden="true" />
       <div className="progress" aria-hidden="true" />
       <Nav theme={theme} toggleTheme={toggleTheme} />
@@ -76,7 +87,9 @@ export default function App() {
                   <h3>{e.title}</h3>
                   <p className="org">{e.org}</p>
                   <ul>
-                    {e.points.map((point) => <li key={point}>{point}</li>)}
+                    {e.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
                   </ul>
                 </div>
               </li>
@@ -89,15 +102,24 @@ export default function App() {
               <li key={c.img}>
                 <button
                   className="thumb"
-                  onClick={() => setImage({ src: `/certs/${c.img}.webp`, alt: c.title + " certificate" })}
+                  onClick={() =>
+                    setImage({
+                      src: `/certs/${c.img}.webp`,
+                      alt: c.title + " certificate",
+                    })
+                  }
                   aria-label={"View certificate: " + c.title}
                 >
                   <img src={`/certs/${c.img}.webp`} alt="" loading="lazy" />
                 </button>
                 <h4>{c.title}</h4>
-                <p>{c.org}, {c.when}</p>
+                <p>
+                  {c.org}, {c.when}
+                </p>
                 {c.verify && (
-                  <a href={c.verify} target="_blank" rel="noreferrer">Verify on Credly</a>
+                  <a href={c.verify} target="_blank" rel="noreferrer">
+                    Verify
+                  </a>
                 )}
               </li>
             ))}
@@ -112,7 +134,9 @@ export default function App() {
                 <dt>{group}</dt>
                 <dd>
                   <ul>
-                    {list.map((skill) => <li key={skill}>{skill}</li>)}
+                    {list.map((skill) => (
+                      <li key={skill}>{skill}</li>
+                    ))}
                   </ul>
                 </dd>
               </div>
@@ -124,7 +148,9 @@ export default function App() {
       </main>
 
       <footer>
-        <div className="wrap">© {new Date().getFullYear()} {me.name}</div>
+        <div className="wrap">
+          © {new Date().getFullYear()} {me.name}
+        </div>
       </footer>
 
       {image && <Lightbox image={image} close={() => setImage(null)} />}

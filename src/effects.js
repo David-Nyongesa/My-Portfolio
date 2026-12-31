@@ -6,7 +6,11 @@ const CLICKABLE = "a, button, input, textarea";
 // Cursor ring, magnetic buttons, hero glow and screenshot tilt.
 export function usePointerEffects(ringRef) {
   useEffect(() => {
-    if (!matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)").matches) return;
+    if (
+      !matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)")
+        .matches
+    )
+      return;
 
     const ring = ringRef.current;
     let mouse = { x: -100, y: -100 };
@@ -35,7 +39,9 @@ export function usePointerEffects(ringRef) {
       magnet = found;
       if (magnet) {
         const r = magnet.getBoundingClientRect();
-        const [ox, oy] = (magnet.style.translate || "0 0").split(" ").map((v) => parseFloat(v) || 0);
+        const [ox, oy] = (magnet.style.translate || "0 0")
+          .split(" ")
+          .map((v) => parseFloat(v) || 0);
         const dx = e.clientX - (r.left - ox + r.width / 2);
         const dy = e.clientY - (r.top - oy + r.height / 2);
         magnet.style.translate = `${dx * 0.25}px ${dy * 0.35}px`;
@@ -68,10 +74,15 @@ export function usePointerEffects(ringRef) {
     // The ring trails the mouse, and wraps itself around a magnetic button.
     const draw = () => {
       let goal = { x: mouse.x, y: mouse.y, w: 34, h: 34 };
-      let radius = "99px";
+      let radius = "65px";
       if (magnet?.isConnected) {
         const r = magnet.getBoundingClientRect();
-        goal = { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width + 12, h: r.height + 12 };
+        goal = {
+          x: r.left + r.width / 2,
+          y: r.top + r.height / 2,
+          w: r.width + 12,
+          h: r.height + 12,
+        };
       }
       for (const key in at) at[key] += (goal[key] - at[key]) * 0.22;
       ring.style.width = at.w + "px";

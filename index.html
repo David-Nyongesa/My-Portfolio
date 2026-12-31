@@ -1,23 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>David Makumi Nyongesa | Software Engineer</title>
-    <meta name="description" content="Software engineer in Nairobi building full-stack web applications with React, Flask and PostgreSQL. Projects, resume and contact." />
-    <meta property="og:title" content="David Makumi Nyongesa | Software Engineer" />
-    <meta property="og:description" content="Full-stack projects, experience and resume." />
-    <meta property="og:type" content="website" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <script>
-      // Set the theme before the page paints, so it never flashes the wrong one.
-      let theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      try { theme = localStorage.theme || theme; } catch {}
-      document.documentElement.dataset.theme = theme;
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>David Makumi Nyongesa | Software Engineer</title>
+  <meta name="description"
+    content="Software engineer in Nairobi building full-stack web applications with React, Flask and PostgreSQL. Projects, resume and contact." />
+  <meta property="og:title" content="David Makumi Nyongesa | Software Engineer" />
+  <meta property="og:description" content="Full-stack projects, experience and resume." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>
+    // Set the theme before the page paints, so it never flashes the wrong one.
+    let theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    try { theme = localStorage.theme || theme; } catch { }
+    document.documentElement.dataset.theme = theme;
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>

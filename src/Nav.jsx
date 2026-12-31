@@ -16,7 +16,9 @@ export function Nav({ theme, toggleTheme }) {
     const onScroll = () => {
       setSolid(scrollY > 24);
       const passed = sections.filter(
-        ([id]) => document.getElementById(id).getBoundingClientRect().top < innerHeight / 3,
+        ([id]) =>
+          document.getElementById(id).getBoundingClientRect().top <
+          innerHeight / 3,
       );
       setActive(passed.at(-1)?.[0] ?? "");
     };
@@ -28,14 +30,35 @@ export function Nav({ theme, toggleTheme }) {
   return (
     <header className={solid ? "nav solid" : "nav"}>
       <div className="wrap">
-        <a href="#top" className="logo" aria-label={me.short + ", back to top"}>DN</a>
+        <a href="#top" className="logo" aria-label={me.short + ", back to top"}>
+          DN
+        </a>
         <nav aria-label="Sections">
           {sections.map(([id, label]) => (
-            <a key={id} href={"#" + id} aria-current={active === id ? "true" : undefined}>{label}</a>
+            <a
+              key={id}
+              href={"#" + id}
+              aria-current={active === id ? "true" : undefined}
+            >
+              {label}
+            </a>
           ))}
         </nav>
-        <button className="theme" onClick={toggleTheme} aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}>
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+        <button
+          className="theme"
+          onClick={toggleTheme}
+          aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            aria-hidden="true"
+          >
             {theme === "dark" ? (
               <>
                 <circle cx="12" cy="12" r="4" />

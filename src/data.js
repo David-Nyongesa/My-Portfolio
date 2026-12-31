@@ -15,7 +15,11 @@ export const projects = [
     kind: "A rental marketplace for homes, cars and motorcycles",
     status: "In development",
     role: "Solo developer",
-    facts: [["79", "API endpoints"], ["400+", "automated tests"], ["3", "rental categories"]],
+    facts: [
+      ["79", "API endpoints"],
+      ["400+", "automated tests"],
+      ["3", "rental categories"],
+    ],
     stack: "React, Redux Toolkit, Tailwind CSS, Flask, PostgreSQL",
     summary:
       "Renters see every fee before they commit, owners are identity-checked, and both sides sign the agreement online.",
@@ -27,9 +31,21 @@ export const projects = [
     next: "Next: M-Pesa payments, payouts and compliance reporting.",
     code: "https://github.com/David-Nyongesa/TrustBridge254",
     shots: [
-      { file: "trustbridge-fees", label: "Fee breakdown", alt: "A flat listing showing rent, service charge, deposit and the total to move in" },
-      { file: "trustbridge-dates", label: "Vehicle dates", alt: "Calendar for choosing the pick-up day of a hired car" },
-      { file: "trustbridge-home", label: "Home", alt: "TrustBridge254 home page with search for homes and vehicles" },
+      {
+        file: "trustbridge-fees",
+        label: "Fee breakdown",
+        alt: "A flat listing showing rent, service charge, deposit and the total to move in",
+      },
+      {
+        file: "trustbridge-dates",
+        label: "Vehicle dates",
+        alt: "Calendar for choosing the pick-up day of a hired car",
+      },
+      {
+        file: "trustbridge-home",
+        label: "Home",
+        alt: "TrustBridge254 home page with search for homes and vehicles",
+      },
     ],
   },
   {
@@ -38,7 +54,11 @@ export const projects = [
     kind: "Inventory and point of sale for small businesses",
     status: "Live",
     role: "Scrum Master, QA and DevOps in a team of four",
-    facts: [["140+", "API endpoints"], ["500+", "automated tests"], ["4", "person team, which I led"]],
+    facts: [
+      ["140+", "API endpoints"],
+      ["500+", "automated tests"],
+      ["4", "person team, which I led"],
+    ],
     stack: "React, JavaScript, Flask, PostgreSQL, Vitest, Pytest",
     summary:
       "One installation serves many businesses. Each runs its till, stockroom and purchasing, takes M-Pesa payments and sees only its own data.",
@@ -50,9 +70,21 @@ export const projects = [
     live: "https://stockpilotke254.netlify.app/",
     code: "https://github.com/David-Nyongesa/StockPilot",
     shots: [
-      { file: "stockpilot-dashboard", label: "Dashboard", alt: "StockPilot dashboard with low stock, approvals and sales for the week" },
-      { file: "stockpilot-till", label: "Till", alt: "StockPilot new sale screen with a basket and cash, M-Pesa or card payment" },
-      { file: "stockpilot-insights", label: "Sales forecast", alt: "StockPilot insights page with a two-week sales forecast chart" },
+      {
+        file: "stockpilot-dashboard",
+        label: "Dashboard",
+        alt: "StockPilot dashboard with low stock, approvals and sales for the week",
+      },
+      {
+        file: "stockpilot-till",
+        label: "Till",
+        alt: "StockPilot new sale screen with a basket and cash, M-Pesa or card payment",
+      },
+      {
+        file: "stockpilot-insights",
+        label: "Sales forecast",
+        alt: "StockPilot insights page with a two-week sales forecast chart",
+      },
     ],
   },
 ];
@@ -82,19 +114,53 @@ export const skills = {
   Backend: ["Flask", "Node.js", "REST APIs"],
   Databases: ["PostgreSQL", "MySQL"],
   Testing: ["Vitest", "Pytest"],
-  "Tools and delivery": ["Git", "GitHub", "GitHub Actions", "Docker", "VS Code", "npm", "Postman", "Vercel", "Netlify", "Render", "Agile"],
-  Design: ["Adobe Illustrator", "Adobe Photoshop", "Canva", "Branding and identity", "Layout and typography"],
+  "Tools and delivery": [
+    "Git",
+    "GitHub",
+    "GitHub Actions",
+    "Docker",
+    "VS Code",
+    "npm",
+    "Postman",
+    "Vercel",
+    "Netlify",
+    "Render",
+    "Agile",
+  ],
+  Design: [
+    "Adobe Illustrator",
+    "Adobe Photoshop",
+    "Canva",
+    "Branding and identity",
+    "Layout and typography",
+  ],
 };
 
 export const certificates = [
-  { img: "moringa", title: "Software Engineering", org: "Moringa School", when: "December 2026" },
+  {
+    img: "moringa",
+    title: "Software Engineering",
+    org: "Moringa School",
+    when: "December 2026",
+  },
   {
     img: "ibm",
     title: "Web Development Fundamentals",
     org: "IBM SkillsBuild",
     when: "June 2026",
-    verify: "https://www.credly.com/badges/a8e9b3a6-5cdd-4c0c-bc03-da78a30d5281",
+    verify:
+      "https://www.credly.com/badges/a8e9b3a6-5cdd-4c0c-bc03-da78a30d5281",
   },
-  { img: "shangtao", title: "Corporate Branding and Graphic Design", org: "Shang Tao Media Arts College", when: "June 2023" },
-  { img: "icdl", title: "ICDL Profile Certificate, Presentation", org: "ICDL Africa", when: "September 2022" },
+  {
+    img: "shangtao",
+    title: "Corporate Branding and Graphic Design",
+    org: "Shang Tao Media Arts College",
+    when: "June 2023",
+  },
+  {
+    img: "icdl",
+    title: "ICDL Profile Certificate, Presentation",
+    org: "ICDL Africa",
+    when: "September 2022",
+  },
 ];
