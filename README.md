@@ -1,3 +1,11 @@
 # Portfolio
-Run locally: `npm install`, then `npm run dev`. Edit content in `src/data.js`.
+
+Run locally with `npm install`, then `npm run dev`.
+
+| To change | Edit |
+|---|---|
+| Projects, experience, skills, certificates, links | `src/data.js` |
+| Resume and CV | replace the files in `public/docs/`, keeping the names |
+| Project screenshots | `public/shots/` (1600 × 938) |
+
 The contact form only works on the deployed Netlify site.
